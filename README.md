@@ -20,4 +20,25 @@ A leakage-free, cost-sensitive machine learning advisor built on **31 years of d
 
 ## Repository Contents
 * `marathwada-soybean-sowing-risk-advisor.ipynb` — Complete end-to-end pipeline (data pull, feature engineering, XGBoost, Platt/Isotonic calibration, SHAP).
-* 
+
+
+## Community Validation & Field Feedback (December 2026)
+
+To check whether the model's assumptions reflect local farming conditions, I translated the project into a one-page Marathi brief and conducted brief **phone interviews with 7 soybean farmers across 7 of the 8 target districts** (Latur, Beed, Dharashiv, Parbhani, Nanded, Jalna, and Hingoli), facilitated through family and community contacts.
+
+*Note: The points below summarize and synthesize their spoken feedback rather than verbatim transcripts.*
+
+| District | Key Feedback on Cost Assumptions & Model Blind Spots |
+|---|---|
+| **Latur** | Confirmed ₹4,500/acre resowing loss is realistic (seed + tractor/sowing costs); emphasized knowing sub-surface soil moisture before sowing. |
+| **Beed** | Noted farmers wait after the first rain because an 8–10 day dry spell often follows; short-term rain persistence matters more than surface wetness. |
+| **Dharashiv** | Flagged ₹1,800/acre delay loss as too low—delayed sowing risks dry spells during flowering, hurting final yield. |
+| **Parbhani** | Pointed out that light soil drains fast while black cotton soil retains moisture; one district-wide recommendation ignores soil differences. |
+| **Nanded** | Emphasized waiting for *vafsa* (optimal soil moisture) rather than sowing on the first shower; resowing costs exceed ₹4,500 when full re-tilling is needed. |
+| **Jalna** | Agreed ₹1,800/acre underestimates delay loss; late sowing affects final output (quintals/acre) while input costs stay fixed. |
+| **Hingoli** | Asked for actionable decisions (*sow now vs. wait 2 days*) combining rainfall, moisture, dry-spell risk, and seed variety—not raw forecasts. |
+
+### Limitations of This Outreach
+- Small, convenience-based sample (n = 7) via family/community contacts rather than a formal randomized survey.
+- Qualitative phone feedback; individual farm costs vary by season, soil type, and labor rates.
+
