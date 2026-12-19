@@ -42,3 +42,14 @@ To check whether the model's assumptions reflect local farming conditions, I tra
 - Small, convenience-based sample (n = 7) via family/community contacts rather than a formal randomized survey.
 - Qualitative phone feedback; individual farm costs vary by season, soil type, and labor rates.
 
+### Delay-Loss Sensitivity Check (Responding to Dharashiv & Jalna Feedback)
+Following feedback that ₹1,800/acre may underestimate downstream yield losses from delayed sowing, I re-ran the 10-year test-set backtest (2016–2025) across higher delay penalties while keeping resowing loss fixed at ₹4,500/acre:
+
+| Delay Cost (₹/acre) | Bayes Threshold | Always-Sow Loss (₹) | Model Loss (₹) | Net Savings (₹) |
+|---|---|---|---|---|
+| 1,800 | 0.286 | ₹873,000 | ₹873,000 | ₹0 |
+| 2,500 | 0.357 | ₹873,000 | ₹873,000 | ₹0 |
+| 3,000 | 0.400 | ₹873,000 | ₹873,000 | ₹0 |
+
+**Interpretation:** Under the 2016–2025 climate regime (6.5% false-start rate), Platt-calibrated probabilities remain conservative and rarely exceed 0.286. As a result, higher delay penalties raise the decision threshold further (0.357–0.400), causing the calibrated model to default to "always sow" across the test window rather than triggering costly false-alarm delays.
+
